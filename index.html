@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Exercise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Element form-Pick Your Preference</title>
+</head>
+ 
+<body>
+
+<h1>Element form-Pick Your Preference</h1>
+
+
+<h2>Dessert</h2>
+<form>
+  <input type="radio" name="dessert"> Cake<br>
+  <input type="radio" name="dessert"> Cheesecake<br>
+  <input type="radio" name="dessert"> Mousse<br><br>
+  <button type="submit">Submit</button>
+</form>
+
+
+<h2>Drink</h2>
+<form>
+  <input type="radio" name="drink"> Coffee<br>
+  <input type="radio" name="drink"> Tea<br>
+  <input type="radio" name="drink"> Juice<br><br>
+  <button type="submit">Submit</button>
+</form>
+
+
+<h2>Time</h2>
+<form>
+  <input type="radio" name="time"> Morning<br>
+  <input type="radio" name="time"> Afternoon<br>
+  <input type="radio" name="time"> Evening<br><br>
+  <button type="submit">Submit</button>
+</form>
+
+<h1>Subvert</h1>
+<form>
+  <h3>Dessert（Cannot submit）</h3>
+  <input type="radio" name="dessert2"> Cake<br>
+  <input type="radio" name="dessert2"> Cheesecake<br>
+  <input type="radio" name="dessert2"> Mousse<br>
+  <button disabled>Submit</button>
+</form>
+
+
+<form onsubmit="this.reset(); return false;">
+  <h3>Drink（Clear all options after submission）</h3>
+  <input type="radio" name="drink2"> Coffee<br>
+  <input type="radio" name="drink2"> Tea<br>
+  <input type="radio" name="drink2"> Juice<br>
+  <button type="submit">Submit</button>
+</form>
+
+
+<form>
+  <h3>Time（Automatically select the "Morning" before making a choice）</h3>
+  <input type="radio" name="time2" checked> Morning<br>
+  <input type="radio" name="time2"> Afternoon<br>
+  <input type="radio" name="time2"> Evening<br>
+  <button type="submit">Submit</button>
+</form>
+
+<h1>Another HTML element</h1>
+
+
+<form>
+  <button type="submit">Click Me</button>
+</form>
+
+<br><br>
+
+
+<form>
+  <button type="submit" style="background:none; border:none; color:blue; text-decoration:underline;">
+    Go Somewhere
+  </button>
+</form>
+
+<br><br>
+
+
+<form>
+
+    This looks like normal text
+ 
+</form>
+
+</body>
+</html>
+
+
+</body>
+</html>
